@@ -1,0 +1,102 @@
+--- 0-00-50.jpg ---
+Polygon 1: cars=4, trucks=1, buses=1, bikes=0, traffic=low
+Polygon 2: cars=0, trucks=1, buses=2, bikes=0, traffic=low
+--- 0-01-10.jpg ---
+Polygon 1: cars=1, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=0, buses=0, bikes=0, traffic=low
+--- 0-02-40.jpg ---
+Polygon 1: cars=1, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=1, buses=1, bikes=0, traffic=low
+--- 0-01-05.jpg ---
+Polygon 1: cars=2, trucks=1, buses=1, bikes=0, traffic=low
+Polygon 2: cars=3, trucks=0, buses=0, bikes=0, traffic=low
+--- 0-00-45.jpg ---
+Polygon 1: cars=5, trucks=1, buses=0, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=2, buses=0, bikes=0, traffic=low
+--- 0-00-55.jpg ---
+Polygon 1: cars=2, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=5, trucks=1, buses=2, bikes=0, traffic=low
+--- 0-01-15.jpg ---
+Polygon 1: cars=3, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=3, trucks=0, buses=0, bikes=0, traffic=low
+--- 0-02-45.jpg ---
+Polygon 1: cars=3, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=0, trucks=0, buses=0, bikes=0, traffic=low
+--- 0-01-00.jpg ---
+Polygon 1: cars=1, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=3, trucks=0, buses=2, bikes=0, traffic=low
+--- 0-00-40.jpg ---
+Polygon 1: cars=0, trucks=0, buses=2, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=0, buses=1, bikes=0, traffic=low
+--- 0-00-30.jpg ---
+Polygon 1: cars=2, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=1, buses=1, bikes=0, traffic=low
+--- 0-02-35.jpg ---
+Polygon 1: cars=2, trucks=0, buses=1, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=2, buses=3, bikes=0, traffic=low
+--- 0-02-20.jpg ---
+Polygon 1: cars=5, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=4, trucks=1, buses=2, bikes=0, traffic=low
+--- 0-00-25.jpg ---
+Polygon 1: cars=4, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=3, trucks=1, buses=4, bikes=0, traffic=low
+--- 0-00-35.jpg ---
+Polygon 1: cars=2, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=3, buses=1, bikes=0, traffic=low
+--- 0-02-30.jpg ---
+Polygon 1: cars=1, trucks=1, buses=0, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=2, buses=1, bikes=0, traffic=low
+--- 0-02-25.jpg ---
+Polygon 1: cars=2, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=0, buses=2, bikes=0, traffic=low
+--- 0-00-20.jpg ---
+Polygon 1: cars=1, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=3, buses=2, bikes=0, traffic=low
+--- 0-00-05.jpg ---
+Polygon 1: cars=2, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=1, buses=0, bikes=0, traffic=low
+--- 0-01-45.jpg ---
+Polygon 1: cars=3, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=0, buses=0, bikes=0, traffic=low
+--- 0-02-00.jpg ---
+Polygon 1: cars=2, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=1, buses=0, bikes=0, traffic=low
+--- 0-02-15.jpg ---
+Polygon 1: cars=4, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=1, buses=1, bikes=0, traffic=low
+--- 0-01-50.jpg ---
+Polygon 1: cars=3, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=2, buses=1, bikes=0, traffic=low
+--- 0-00-10.jpg ---
+Polygon 1: cars=6, trucks=0, buses=2, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=0, buses=2, bikes=0, traffic=low
+--- 0-00-00.jpg ---
+Polygon 1: cars=3, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=3, trucks=1, buses=2, bikes=0, traffic=low
+--- 0-01-40.jpg ---
+Polygon 1: cars=1, trucks=0, buses=1, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=1, buses=1, bikes=0, traffic=low
+--- 0-02-05.jpg ---
+Polygon 1: cars=3, trucks=0, buses=1, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=3, buses=3, bikes=0, traffic=low
+--- 0-02-10.jpg ---
+Polygon 1: cars=3, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=4, trucks=3, buses=1, bikes=0, traffic=low
+--- 0-01-55.jpg ---
+Polygon 1: cars=1, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=0, trucks=1, buses=1, bikes=0, traffic=low
+--- 0-00-15.jpg ---
+Polygon 1: cars=0, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=3, trucks=2, buses=2, bikes=0, traffic=low
+--- 0-01-25.jpg ---
+Polygon 1: cars=7, trucks=0, buses=1, bikes=0, traffic=low
+Polygon 2: cars=0, trucks=1, buses=1, bikes=0, traffic=low
+--- 0-01-30.jpg ---
+Polygon 1: cars=2, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=2, trucks=0, buses=1, bikes=0, traffic=low
+--- 0-01-20.jpg ---
+Polygon 1: cars=3, trucks=1, buses=0, bikes=0, traffic=low
+Polygon 2: cars=1, trucks=0, buses=2, bikes=0, traffic=low
+--- 0-01-35.jpg ---
+Polygon 1: cars=7, trucks=0, buses=0, bikes=0, traffic=low
+Polygon 2: cars=0, trucks=1, buses=0, bikes=0, traffic=low
